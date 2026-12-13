@@ -1,3 +1,9 @@
+# Portfolio links
+
+[Open the current portfolio](https://yamanoe.github.io/). This repository keeps older bookmarks working.
+
+## Original project documentation
+
 # yaman-portfolio
 
 The personal portfolio of Yaman Obaidat, AI/ML Engineer in Amman, Jordan.
